@@ -1,0 +1,19 @@
+# Secrets and local config
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Run output
+spike/logs/
+*.jsonl
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
